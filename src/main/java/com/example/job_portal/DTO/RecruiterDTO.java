@@ -1,0 +1,26 @@
+package com.example.job_portal.DTO;
+
+public class RecruiterDTO {
+	
+	public Long id;
+	public String name;
+	public String email;
+	public String companyName;
+	public String phone;
+	public String companyDescription;
+	public String companyWebsite;
+	
+
+	public RecruiterDTO(Long id, String name, String email, String companyName, String phone, String companyDescription,
+			String companyWebsite) {
+		this.id = id;
+		this.name = name;
+		this.email = email;
+		this.companyName = companyName;
+		this.phone = phone;
+		this.companyDescription = companyDescription;
+		this.companyWebsite = companyWebsite;
+	}
+	
+	
+}
